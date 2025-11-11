@@ -1,0 +1,24 @@
+{
+  "name": "orders-service",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "amqplib": "^0.10.4",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "nanoid": "^5.0.7",
+    "node-fetch": "^3.3.2",
+    "node-fetch-retry": "^2.0.1",
+    "opossum": "^9.0.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "prisma": "^6.17.1"
+  }
+}
